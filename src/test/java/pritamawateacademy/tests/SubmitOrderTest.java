@@ -21,6 +21,7 @@ public class SubmitOrderTest extends BaseTest
         // TODO Auto-generated method stub
         ProductCatalogue productCatalogue = landingPage.loginApplication(input.get("email"), input.get("password"));
 
+        //this line is unused and can be deleted
         List<WebElement> products = productCatalogue.getProductList();
 
         productCatalogue.addProductToCart(input.get("product"));
