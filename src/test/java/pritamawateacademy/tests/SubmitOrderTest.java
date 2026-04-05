@@ -22,6 +22,7 @@ public class SubmitOrderTest extends BaseTest
         ProductCatalogue productCatalogue = landingPage.loginApplication(input.get("email"), input.get("password"));
 
         //this line is unused and can be deleted
+        //testing webhook by adding this line
         List<WebElement> products = productCatalogue.getProductList();
 
         productCatalogue.addProductToCart(input.get("product"));
